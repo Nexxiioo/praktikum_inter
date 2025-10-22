@@ -1,0 +1,79 @@
+.title {
+    color: rgb(255, 255, 255);
+}
+
+body {
+    background-color: rgb(82, 79, 79);
+}
+
+h1 {
+    color: white;             
+}
+
+img {
+    height: 350px;
+    width: 350px;
+
+}
+
+p {
+    color: #ffffff;
+
+}
+
+.plan {
+    height: 400px;
+    width: 950px;
+}
+
+.text1 {
+    width: 75%;
+    color: #ffffff;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0%;
+    padding: 0%;
+    overflow: hidden;
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+}
+ul li {
+    display: inline-block;
+}
+
+
+ul li a {
+    display: block;
+    color: darkgray;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: rgb(248, 248, 248);
+}
+.oben{
+    text-align: center;
+}
+.umrandete-tabelle {
+  border: 10px solid black;               
+  border-spacing: 0;
+  padding: 5px;
+}
+.umrandete-tabelle td, .umrandete-tabelle th {
+  border: none;
+}
+.container {
+  text-align: center;
+}
+.kreis {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+

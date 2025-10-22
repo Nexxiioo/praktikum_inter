@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title class="title">In 30 Tagen am Gesündesten Leben</title>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Klickbare Kreise</title>
+</head>
+<body>
+
+    <style>
+        .kreis-link {
+            display: inline-block;
+            width: 100px;                
+            height: 100px;
+            margin: 60px;
+            background-color: #000000;
+            color: darkgray;
+            text-align: center;
+            line-height: 100px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+
+        .kreis-link:hover {
+            background-color: #fcfcfc;
+        }
+    </style>
+<h1 class="oben">In 30 Tagen am Gesündesten Leben</h1>
+<label for="progress-bar">Fortschritt:</label>
+<progress id="progress-bar" value="50" max="100">50%</progress>
+<div class="container">
+        <a href="index.html" class="kreis-link">Home</a>             
+        <a href="Ernährung.html" class="kreis-link">Ernährung</a>
+        <a href="Fitness.html" class="kreis-link">Fitness</a>
+        <a href="Reultate.html" class="kreis-link">Resultate</a>
+        <a href="Com.html" class="kreis-link">Community</a>
+    </div>
+    <div class="container">
+    <img  src="img/bild.png"alt="Salat">
+    </div>
+</body>
+</html>
