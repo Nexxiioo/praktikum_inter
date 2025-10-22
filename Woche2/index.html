@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html lang="">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <title>Titel</title>
+
+</head>
+
+<body>
+<h1>Überschrift</h1>
+<div>
+    <p id="anzeigen">test <br></p>
+    <p id="gehalt">test2 </br></p>
+    <p id="neues_gehalt">test3 </br></p>
+    </div>
+    
+
+
+<script>
+let Name = "Nevio";
+let Alter = 17;
+let Wohnort = "Ladenburg";
+let gehalt = 150.7;
+let sap= 123456;
+let neues_gehalt=gehalt+150;
+
+let text = "Hallo " + Name + ", du wohnst in " + Wohnort + " und bist  " + Alter + " Jahre alt. Ich verdiene " + gehalt + "$ im Monat: " + sap + " Ist mein sap ";
+let text_gehalt="Mein momentanes gehalt ist: "+ gehalt + "$";
+let text_neugeld="Mein neues Gehalt ist:" + neues_gehalt;
+
+document.getElementById("anzeigen").textContent = text;
+document.getElementById("gehalt").textContent = text_gehalt;
+document.getElementById("neues_gehalt").textContent = text_neugeld;
+
+
+</script>
+</body>
+
+</html>
